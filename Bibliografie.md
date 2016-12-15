@@ -13,6 +13,6 @@ Schlüsselwörter: Literaturverwaltungsprogramm, Zotero, Katalogisierung, Unselb
 
 ## Weitere Erwähnungen, Zitationen
 
-Martin Faßnacht, "Der Fachinformationsdienst (FID) Theologie an der UB Tübingen". Südwest-Info : Mitteilungsblatt des VDB-Regionalverbands Südwest, 29 (2016). http://www.vdb-online.org/landesverbaende/sw/sw-info/suedwest-info-29-2016.pdf
+Martin Faßnacht, "Der Fachinformationsdienst (FID) Theologie an der UB Tübingen". Südwest-Info : Mitteilungsblatt des VDB-Regionalverbands Südwest, 29 (2016), S. 26-29. http://www.vdb-online.org/landesverbaende/sw/sw-info/suedwest-info-29-2016.pdf
 
 <blockquote>Nach wie vor wird die größte Menge an Aufsatzmetadaten für den IxTheo von Mitarbeiterinnen  und  Mitarbeitern  der  UB  Tübingen  produziert.  Die  Ausweitung  auf  1.349  Zeitschriften  kann  nur  durch  die  Einführung  neuer,  halbautomatischer  Produktionsverfahren geleistet  werden.  Da  bei  elektronischen  Zeitschriften  die  Aufsatzmetadaten  im  Internet veröffentlicht  sind,  können  sie  durch  die  Weiterentwicklung  des  freien  Literaturverwaltungsprogramms  Zotero  halbautomatisch  nachgenutzt  werden. </blockquote>
