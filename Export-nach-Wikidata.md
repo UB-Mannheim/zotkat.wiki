@@ -2,6 +2,8 @@ Mit dem Ausgabeformat "Wikidata QuickStatements" können bibliographische Daten 
 
 Am schnellsten geht der Export per Drag & Drop. Dazu ist zunächst in den Zotero-Einstellungen unter "Export" das Standardausgabeformat auf "Wikidata QuickStatements" einzustellen. Anschließend unter https://tools.wmflabs.org/quickstatements/ "Import V1 commands" auswählen und die Publikation aus Zotero per Drag & Drop in das Textfenster ziehen.
 
+![zpreferences-wikidata](https://user-images.githubusercontent.com/5199995/26927459-3a9120e6-4c52-11e7-818a-8beb47a27d62.png)
+
 ## Achtung
 
 * Zotero prüft nicht, ob die Publikation bereits in Wikidata eingetragen ist!
