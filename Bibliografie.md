@@ -1,5 +1,6 @@
-## Hauptreferenz
-Timotheus Chang-whae Kim, Philipp Zumstein, "Semiautomatische Katalogisierung und Normdatenverknüpfung mit Zotero im Index Theologicus". LIBREAS. Library Ideas, 29 (2016). http://libreas.eu/ausgabe29/05kim/
+## Hauptreferenzen
+
+* Timotheus Chang-whae Kim, Philipp Zumstein, "Semiautomatische Katalogisierung und Normdatenverknüpfung mit Zotero im Index Theologicus". LIBREAS. Library Ideas, 29 (2016). http://libreas.eu/ausgabe29/05kim/
 
 <blockquote>
 <p>Im Folgenden soll aufgezeigt werden, wie derzeit das Literaturverwaltungsprogramm Zotero innerhalb des Index Theologicus genutzt wird, um unselbstständige Literatur in einem bibliothekarischen Katalogisierungssystem zu erfassen. Die modulare und flexible Architektur der Open Source Software erlaubt es, die bereits kollaborativ zusammengetragene Programmierarbeit zur Datenextraktion mitzunutzen. Das vorgestellte semiautomatische Verfahren bringt auch bei der Verknüpfung von Normdaten erhebliche Vorteile für die Medienbearbeitung.
@@ -10,9 +11,16 @@ Schlüsselwörter: Literaturverwaltungsprogramm, Zotero, Katalogisierung, Unselb
 <p>Abstract: This article presents an approach to use the reference management software Zotero within the theological article database Index Theologicus to catalogue article metadata for a library management system. Zotero's Open Source nature and flexible architecture allowed us to seamlessly reuse the vast amount of data extraction routines collaboratively developed for the software. We will show how the semi-automatic workflow we developed will make authority linking fun again.</p>
 </blockquote>
 
+* Timotheus Chang Whae Kim, Philipp Zumstein, "Mit Open Source die Aufsatzkatalogisierung reformieren". Vortrag auf dem deutschen Bibliothekartag 2017. http://nbn-resolving.de/urn/resolver.pl?urn:nbn:de:0290-opus4-29930
+
+> Aufsatzkatalogisierung in Bibliotheken findet etwa im Rahmen von Spezialbibliographien wie Landes- oder Fachbibliographien statt und in dem Zuge werden unselbständige Werke wie etwa Aufsätze, Beiträge und Rezensionen in größeren Mengen erschlossen. Dabei werden Titelaufnahmen einzelner Aufsätze in der Regel manuell aus der gedruckten oder elektronischen Vorlage abgeschrieben, was einen nicht unerheblichen Aufwand mit sich bringt. Vor allem beim Kopieren der Informationen aus Webseiten bei elektronischen Zeitschriften bietet es sich an, auf softwareunterstützende, semiautomatische Workflows zurückzugreifen. Anhand der freien Open Source Software Zotero zeigen wir in dem Vortrag, wie man diese bibliographischen Informationen aus dem Web in die Bibliotheks-Metadatenwelt bringen kann. Das neue technische Verfahren ist bei der Fachbibliographie “Index Theologicus” erfolgreich im EinsatzIn seiner Funktion als Literaturverwaltungsprogramm kann Zotero bereits die bibliographischen Metadaten aus einer Vielzahl von Webseiten extrahieren und ist darüber hinaus vielfältig erweiterbar. Für die Praxis wurde dabei eine zusätzliche Exportmöglichkeit zum Katalogisierungsclient WinIBW institutionsübergreifend entwickelt. Das kollaborative Entwickeln und Pflegen von offener Software kann dabei mit der gemeinsamen Katalogisierung und dem Teilen der bibliographischen Metadaten in Bibliotheken verglichen werden.
 
 ## Weitere Erwähnungen, Zitationen
 
-Martin Faßnacht, "Der Fachinformationsdienst (FID) Theologie an der UB Tübingen". Südwest-Info : Mitteilungsblatt des VDB-Regionalverbands Südwest, 29 (2016), S. 26-29. http://www.vdb-online.org/landesverbaende/sw/sw-info/suedwest-info-29-2016.pdf
+* Martin Faßnacht, "Der Fachinformationsdienst (FID) Theologie an der UB Tübingen". Südwest-Info : Mitteilungsblatt des VDB-Regionalverbands Südwest, 29 (2016), S. 26-29. http://www.vdb-online.org/landesverbaende/sw/sw-info/suedwest-info-29-2016.pdf
 
 <blockquote>Nach wie vor wird die größte Menge an Aufsatzmetadaten für den IxTheo von Mitarbeiterinnen  und  Mitarbeitern  der  UB  Tübingen  produziert.  Die  Ausweitung  auf  1.349  Zeitschriften  kann  nur  durch  die  Einführung  neuer,  halbautomatischer  Produktionsverfahren geleistet  werden.  Da  bei  elektronischen  Zeitschriften  die  Aufsatzmetadaten  im  Internet veröffentlicht  sind,  können  sie  durch  die  Weiterentwicklung  des  freien  Literaturverwaltungsprogramms  Zotero  halbautomatisch  nachgenutzt  werden. </blockquote>
+
+* Heidrun Wiesnmüller, "Eindrücke vom Bibliothekartag in Frankfurt (Teil 2)". Basiswissen RDA [Blog] (30.06.2017). https://www.basiswissen-rda.de/bibliothekartag2017-teil-2/
+
+> Halbautomatische Methoden wie die gerade beschriebene "Aufsatzkatalogisierungsreform" (oder ist es schon eine "Revolution"?) ermöglichen eine hohe Rationalisierung, ohne die Qualität zu gefährden. Denn es ist ja immer noch ein Mensch involviert, der die Daten prüft und ggf. korrigieren kann. Vielleicht ist dies der Königsweg für die Erschließung - zumindest für den Kernbereich der in Bibliotheken gesammelten bzw. nachgewiesenen Ressourcen? Leider läuft es derzeit vielfach eher in Richtung Vollautomatisierung, wie auch das jüngst veröffentlichte neue DNB-Konzept zur Inhaltserschließung zeigt. 
