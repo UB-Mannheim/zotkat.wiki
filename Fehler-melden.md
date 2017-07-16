@@ -2,7 +2,7 @@ Um einen Fehler zu melden oder auch um Ideen für neue Erweiterungen bzw. der Au
 
 ![github-issues](https://cloud.githubusercontent.com/assets/5199995/12380491/73092c2a-bd74-11e5-8abc-285e4e57100f.png)
 
-Unter den Issues befindet sich eine Liste mit bereits gemeldeter Fehler bzw. Diskussionen für zusätzliche Funktionalitäten. Einen neuen Eintrag startet man durch einen Klick auf den grünen Button "New Issue":
+Unter den Issues befindet sich eine Liste mit bereits gemeldeten Fehlern bzw. Diskussionen für zusätzliche Funktionalitäten. Einen neuen Eintrag startet man durch einen Klick auf den grünen Button "New Issue":
 
 ![new-issue](https://cloud.githubusercontent.com/assets/5199995/12380506/cf654152-bd74-11e5-90ce-f145e45e47a8.jpg) 
 
