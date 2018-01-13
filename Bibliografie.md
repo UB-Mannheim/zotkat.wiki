@@ -21,6 +21,12 @@ Schlüsselwörter: Literaturverwaltungsprogramm, Zotero, Katalogisierung, Unselb
 
 <blockquote>Nach wie vor wird die größte Menge an Aufsatzmetadaten für den IxTheo von Mitarbeiterinnen  und  Mitarbeitern  der  UB  Tübingen  produziert.  Die  Ausweitung  auf  1.349  Zeitschriften  kann  nur  durch  die  Einführung  neuer,  halbautomatischer  Produktionsverfahren geleistet  werden.  Da  bei  elektronischen  Zeitschriften  die  Aufsatzmetadaten  im  Internet veröffentlicht  sind,  können  sie  durch  die  Weiterentwicklung  des  freien  Literaturverwaltungsprogramms  Zotero  halbautomatisch  nachgenutzt  werden. </blockquote>
 
+* Martin Faßnacht, Winfried Gebhard, "Index Theologicus – neue Produktionsverfahren bei der Bibliographieerstellung". B.I.T. online : Bibliothek, Information, Technologie, 19,6 (2016), S. 511–514. http://www.b-i-t-online.de/heft/2016-06-nachrichtenbeitrag-fassnacht.pdf
+
+<blockquote>Für elektronisch vorliegende Metadaten wurde das Literaturverwaltungsprogramm Zotero so weiterentwickelt, 
+dass die Metadaten in einem halbautomatischen Verfahren aus dem Internet übernommen und direkt in das im Südwestdeutschen Bibliotheksverbund (SWB) genutzte Pica-Format transformiert werden können.</blockquote>
+
+
 * Heidrun Wiesenmüller, "Eindrücke vom Bibliothekartag in Frankfurt (Teil 2)". Basiswissen RDA [Blog] (30.06.2017). https://www.basiswissen-rda.de/bibliothekartag2017-teil-2/
 
 > Halbautomatische Methoden wie die gerade beschriebene "Aufsatzkatalogisierungsreform" (oder ist es schon eine "Revolution"?) ermöglichen eine hohe Rationalisierung, ohne die Qualität zu gefährden. Denn es ist ja immer noch ein Mensch involviert, der die Daten prüft und ggf. korrigieren kann. Vielleicht ist dies der Königsweg für die Erschließung - zumindest für den Kernbereich der in Bibliotheken gesammelten bzw. nachgewiesenen Ressourcen? Leider läuft es derzeit vielfach eher in Richtung Vollautomatisierung, wie auch das jüngst veröffentlichte neue DNB-Konzept zur Inhaltserschließung zeigt. 
