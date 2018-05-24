@@ -1,0 +1,2 @@
+* Video zum LIBREAS Artikel: https://cdn.rawgit.com/libreas/ausgabe29/master/05kim/video/zotkat-demot.mp4
+* Kim, Timotheus Chang Whae. (2018): zotkat batch upload [Zenodo] http://doi.org/10.5281/zenodo.1250814
